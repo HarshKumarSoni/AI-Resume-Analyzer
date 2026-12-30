@@ -1,6 +1,10 @@
 # AI Resume Analyzer
 
-An AI-powered web application that analyzes resumes against job descriptions and provides personalized feedback to help candidates improve their resumes.
+An AI-powered full-stack web application that analyzes resumes against job descriptions and provides personalized feedback to help candidates improve their resumes and identify skill gaps.
+
+## Live Demo
+
+**[Visit AI Resume Analyzer](https://ai-resume-analyzer-glfusssq8-harsh-kumar-soni.vercel.app/)**
 
 ## Features
 
@@ -16,19 +20,26 @@ An AI-powered web application that analyzes resumes against job descriptions and
 
 ## Tech Stack
 
-### Frontend
+**Frontend**
 - React.js
 - Vite
 - CSS
 
-### Backend
+**Backend**
 - Node.js
 - Express.js
 - Multer
 - PDF-Parse
 
-### AI Integration
+**AI Integration**
 - Google Gemini API
+
+**Deployment**
+- Vercel (Frontend)
+- Render (Backend)
+
+**Version Control**
+- Git and GitHub
 
 ## Project Structure
 
@@ -53,14 +64,14 @@ git clone https://github.com/HarshKumarSoni/AI-Resume-Analyzer.git
 cd AI-Resume-Analyzer
 ```
 
-### 2. Install and start the backend
+### 2. Set up the backend
 
 ```bash
 cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder:
+Create a `.env` file inside the `backend` folder:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
@@ -73,35 +84,47 @@ Start the backend:
 npm run dev
 ```
 
-### 3. Install and start the frontend
+### 3. Set up the frontend
 
 Open another terminal:
 
 ```bash
-cd AI-Resume-Analyzer/frontend
+cd frontend
 npm install
+```
+
+Create a `.env` file inside the `frontend` folder:
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+Start the frontend:
+
+```bash
 npm run dev
 ```
 
 Open the local URL provided by Vite, usually:
 
-http://localhost:5173
+`http://localhost:5173`
 
 ## How It Works
 
 1. Upload a PDF resume.
 2. Enter the target job description.
-3. The backend receives the resume and job description.
+3. The frontend sends the resume and job description to the backend.
 4. PDF-Parse extracts the resume text.
 5. Gemini AI evaluates the resume against the job description.
 6. The backend returns structured analysis results.
-7. The frontend displays the score, matched skills, missing skills, strengths and suggestions.
+7. The frontend displays the compatibility score, matched skills, missing skills, strengths, and suggestions.
 
 ## Security
 
 - API keys are stored in environment variables.
 - Environment files are excluded from Git.
 - PDF uploads are limited to 5 MB.
+- API keys are not exposed in frontend source code.
 
 ## Disclaimer
 
@@ -109,6 +132,7 @@ The AI-generated compatibility score is an indicative assessment and does not gu
 
 ## Author
 
-Harsh Kumar Soni
+**Harsh Kumar Soni**
 
-GitHub: [HarshKumarSoni](https://github.com/HarshKumarSoni)
+- GitHub: [HarshKumarSoni](https://github.com/HarshKumarSoni)
+- Live Project: [AI Resume Analyzer](https://ai-resume-analyzer-glfusssq8-harsh-kumar-soni.vercel.app/)
