@@ -61,7 +61,7 @@ function App() {
       setAnalysis(null);
 
       const response = await
-       fetch("https://ai-resume-analyzer-t7ag.onrender.com/api/upload",
+       fetch(`${import.meta.env.VITE_API_URL}/api/upload`, 
         {
           method: "POST",
           body: formData,
