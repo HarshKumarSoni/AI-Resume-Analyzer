@@ -60,8 +60,8 @@ function App() {
       setMessage("Analyzing your resume...");
       setAnalysis(null);
 
-      const response = await fetch(
-        "http://localhost:5000/api/upload",
+      const response = await
+       fetch("https://ai-resume-analyzer-t7ag.onrender.com/api/upload",
         {
           method: "POST",
           body: formData,
